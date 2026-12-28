@@ -3,7 +3,8 @@ name: Fetch Planif-Neige Data
 on:
   # À désactiver hors-saison (service de la ville arrêté)
   schedule:
-    - cron: '*/20 * * * *'
+    # Toutes les 20 minutes, en évitant le début de l'heure (surcharge GitHub)
+    - cron: '7,27,47 * * * *'
 
   # Permettre l'exécution manuelle
   workflow_dispatch:
